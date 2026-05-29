@@ -1,4 +1,4 @@
-# Veterinaria Express
+# Veterinaria MQCR
 
 Aplicación web para gestionar el registro de mascotas de una clínica veterinaria, desarrollada con **Laravel 13** y **PostgreSQL**.
 Implementa un CRUD completo sobre el recurso Mascota con su relación a Especie.
